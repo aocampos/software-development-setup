@@ -50,6 +50,13 @@ brew install --cask tableplus
 brew install --cask postman
 ```
 
+> K9s - Kubernetes CLI
+
+```
+brew install derailed/k9s/k9s
+```
+
+
 ## Mac utilities
 
 > Rectangle

@@ -64,6 +64,12 @@ brew install --cask rectangle
 brew install --cask clipy
 ```
 
+> Superwhisper
+
+```
+https://superwhisper.com
+```
+
 ## for Java
 
 > SdkMan
@@ -74,10 +80,20 @@ brew install --cask clipy
 
 ```
 brew install --cask intellij-idea-ce
+https://www.jetbrains.com/toolbox-app/
 ```
 
 > Maven
 
 ```
 brew install maven
+```
+
+## for Python
+
+> pyenv
+
+```
+https://github.com/pyenv/pyenv
+brew install pyenv
 ```

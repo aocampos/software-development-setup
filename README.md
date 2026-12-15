@@ -104,3 +104,15 @@ brew install maven
 https://github.com/pyenv/pyenv
 brew install pyenv
 ```
+
+## for NodeJs
+
+> nvm
+
+[NVM](https://www.nvmnode.com)
+
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
+nvm install 26
+
+```
